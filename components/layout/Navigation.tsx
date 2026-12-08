@@ -12,6 +12,7 @@ const navLinks = [
   { href: "/sanctuary/bloom", label: "Bloom" },
   { href: "/sanctuary/wisdom-board", label: "Wisdom Board" },
   { href: "/sanctuary/community", label: "Community" },
+  { href: "/ecstatic-dance", label: "Ecstatic Dance" },
 ];
 
 export default function Navigation() {
