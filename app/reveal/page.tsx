@@ -334,7 +334,7 @@ export default function RevealPage() {
               onClick={() => (window.location.href = "/login")}
               className="btn-golden w-full text-center py-4 text-lg block"
             >
-              Enter the Sanctuary — $77.77/month
+              Enter the Sanctuary — $40 CAD/month
             </button>
           </ScrollReveal>
         )}
