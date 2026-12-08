@@ -192,9 +192,23 @@ export default function EcstaticDancePage() {
                 </a>
               </div>
             </div>
+          
+            <div className="mt-7 rounded-xl border border-golden-400/20 bg-white/[0.025] p-5 text-center">
+              <h3 className="font-display text-xl text-golden-400">
+                Your Meeting Link
+              </h3>
+              <p className="mx-auto mt-3 max-w-xl font-body leading-relaxed text-white/65">
+                Your private Google Meet link and final event instructions
+                will be emailed to registered participants a few days before
+                the event. Please make sure you provide a valid email address
+                when registering.
+              </p>
+            </div>
+
             <p className="mt-5 text-center text-xs leading-relaxed text-white/40">
               Payments are securely processed by Stripe. The member rate is intended for current Sea Within members.
             </p>
+
           </section>
 
           <section className="mb-16">
@@ -224,9 +238,7 @@ export default function EcstaticDancePage() {
             <p className="mx-auto mt-5 max-w-xl font-body leading-relaxed text-white/55">
               Different beats. Different moves. One world moving together.
             </p>
-            <a href="#admission" className="btn-golden mt-9 inline-block px-10 py-4 text-center text-lg">
-              Join the gathering
-            </a>
+          
             <p className="mt-12 font-whisper text-sm uppercase tracking-[4px] text-golden-400/50">
               A Sea Within experience
             </p>
