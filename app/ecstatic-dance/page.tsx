@@ -58,22 +58,23 @@ export default function EcstaticDancePage() {
               We bring the space. You bring the music that moves you.
             </p>
 
-            {/* Event invitation video */}
-            <div className="mt-10 mb-12 overflow-hidden rounded-2xl border border-golden-400/20 bg-black/30 shadow-[0_18px_50px_rgba(0,0,0,0.25)]">
-              <video
-                controls
-                preload="metadata"
-                playsInline
-                className="block aspect-video h-auto w-full bg-black object-contain"
-                aria-label="Ecstatic Dance — Sea Within Style event invitation video"
-              >
-                <source
-                  src="/videos/seawithin-ecstatic-dance.mp4"
-                  type="video/mp4"
-                />
-                Your browser does not support video playback.
-              </video>
-            </div>
+{/* Event invitation video */}
+<div className="mt-10 mb-12 mx-auto w-full max-w-[420px] overflow-hidden rounded-2xl border border-golden-400/20 bg-black/30 shadow-[0_18px_50px_rgba(0,0,0,0.25)]">
+  <video
+    controls
+    preload="metadata"
+    playsInline
+    className="block aspect-[9/16] h-auto w-full bg-black object-contain"
+    aria-label="Ecstatic Dance — Sea Within Style event invitation video"
+  >
+    <source
+      src="/videos/seawithin-ecstatic-dance.mp4"
+      type="video/mp4"
+    />
+    Your browser does not support video playback.
+  </video>
+</div>
+
 
             <div className="mt-12 grid gap-4 border-y border-golden-400/20 py-7 text-center sm:grid-cols-3">
               <div>
