@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -115,7 +116,9 @@ export default function Navigation() {
               <button
                 key={link.href}
                 onClick={() => {
-                  if (user === null) {
+                  if (link.href === "/ecstatic-dance") {
+                    router.push(link.href);
+                  } else if (user === null) {
                     router.push("/reveal");
                   } else {
                     router.push(link.href);
@@ -178,7 +181,10 @@ export default function Navigation() {
                     key={link.href}
                     onClick={() => {
                       setIsMobileMenuOpen(false);
-                      if (user === null) {
+
+                      if (link.href === "/ecstatic-dance") {
+                        router.push(link.href);
+                      } else if (user === null) {
                         router.push("/reveal");
                       } else {
                         router.push(link.href);
