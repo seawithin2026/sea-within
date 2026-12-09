@@ -313,27 +313,6 @@ export default function RevealPage() {
           />
         </div>
 
-{/* NEW — Learn more about Sea Within */}
-        {ready && (
-          <ScrollReveal delay={1000}>
-            <div className="mt-20 border-t border-golden-400/20 pt-12 text-center">
-              <h2 className="font-display text-3xl font-light mb-4 text-white/90">
-                Want to know more about Sea Within?
-              </h2>
-
-              <p className="mx-auto mb-8 max-w-xl font-body leading-relaxed text-white/60">
-                Discover the vision, the purpose, and the story behind Sea Within.
-              </p>
-
-              <a
-                href="/about-sea-within.html"
-                className="btn-golden inline-block px-8 py-4 text-center text-base"
-              >
-                Discover Sea Within
-              </a>
-            </div>
-          </ScrollReveal>
-        )}
 
         {/* Invitation */}
         {ready && (
@@ -356,7 +335,27 @@ export default function RevealPage() {
           </ScrollReveal>
         )}
 
-       
+       {/* NEW — Learn more about Sea Within */}
+        {ready && (
+          <ScrollReveal delay={1000}>
+            <div className="mt-20 border-t border-golden-400/20 pt-12 text-center">
+              <h2 className="font-display text-3xl font-light mb-4 text-white/90">
+                Want to know more about Sea Within?
+              </h2>
+
+              <p className="mx-auto mb-8 max-w-xl font-body leading-relaxed text-white/60">
+                Discover the vision, the purpose, and the story behind Sea Within.
+              </p>
+
+              <a
+                href="/about-sea-within.html"
+                className="btn-golden inline-block px-8 py-4 text-center text-base"
+              >
+                Discover Sea Within
+              </a>
+            </div>
+          </ScrollReveal>
+        )}
       </section>
 
       {/* ⭐ SCROLL ARROW STYLES */}
